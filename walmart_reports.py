@@ -9,18 +9,6 @@ WALMART_DATE_DIM   : DATE_ID, STORE_DATE, ISHOLIDAY
 Install:
   pip3 install pandas plotly seaborn matplotlib sqlalchemy snowflake-sqlalchemy python-dotenv
 """
-
-import os
-import warnings
-import pandas as pd
-import matplotlib.pyplot as plt
-import matplotlib.ticker as mticker
-import seaborn as sns
-import plotly.express as px
-from sqlalchemy import create_engine, text
-from snowflake.sqlalchemy import URL
-from dotenv import load_dotenv
-
 warnings.filterwarnings("ignore")
 load_dotenv(os.path.join(os.path.dirname(__file__), '.env'))
 
